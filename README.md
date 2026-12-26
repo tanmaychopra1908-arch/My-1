@@ -1,0 +1,1 @@
+JARVIS Music Android prototype\nBuild with Android Studio (JDK 17, Gradle 8.9, Android SDK 35) or GitHub Actions.\nLocal music picker, playback service, tap-to-speak and TTS. No Spotify/YouTube integration or always-on wake word.\n
